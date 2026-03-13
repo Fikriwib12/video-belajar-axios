@@ -3,8 +3,6 @@ import { createRoot } from "react-dom/client";
 import "./index.css";
 import App from "./App.jsx";
 import { createBrowserRouter, RouterProvider } from "react-router";
-import Login from "./pages/Login.jsx";
-import Home from "./pages/Home.jsx";
 import FormCourse from "./pages/FormCourse.jsx";
 import FormUpdateCourse from "./pages/FormUpdateCourse.jsx";
 
